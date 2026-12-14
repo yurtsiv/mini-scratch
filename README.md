@@ -11,7 +11,8 @@ previews that follow your finger, and the whole layout is a resizable stage over
 editor. Under the hood it runs the real Scratch engine — `scratch-vm`, `scratch-render`
 and `scratch-audio` — so blocks execute exactly as they do in Scratch.
 
-Built with React, TypeScript and Recoil.
+<img height="500" alt="Screenshot 2026-12-14 at 21 44 46" src="https://github.com/user-attachments/assets/d4aaa1d2-5e09-4a26-99e0-e538f464c853" />
+
 
 ## Running it
 
