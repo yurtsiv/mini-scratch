@@ -11,7 +11,7 @@ const wait = (time) =>
 const spritesLibBtn = (page) => page.$('[data-testid="sprites-lib-button"]')
 const scriptEditorBtn = (page) => page.$('[data-testid="script-editor-button"')
 
-describe('Mini Scratch', () => {
+describe('Scoot', () => {
   /** @type {puppeteer.Page} */
   let page
   /** @type {puppeteer.Browser} */
@@ -27,8 +27,8 @@ describe('Mini Scratch', () => {
     browser.close()
   })
 
-  it('should be titled "Mini Scratch"', async () => {
-    await expect(page.title()).resolves.toMatch('Mini Scratch')
+  it('should be titled "Scoot"', async () => {
+    await expect(page.title()).resolves.toMatch('Scoot')
   })
 
   it('should change navigation buttons', async (done) => {
